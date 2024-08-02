@@ -1,1 +1,8 @@
-Welcome to the swift-dune wiki!
+# Sprites
+
+## Animations
+
+- Characters
+- [Worm call](Worm-call)
+- [Deaths](Paul-death)
+- Night attack
