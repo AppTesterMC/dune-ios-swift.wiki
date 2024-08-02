@@ -3,6 +3,6 @@
 ## Animations
 
 - Characters
-- Worm call
+- [Worm call](Animations-%E2%80%90-Worm-call)
 - Night attack
 - Deaths
