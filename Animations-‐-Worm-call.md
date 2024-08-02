@@ -8,7 +8,8 @@ Therefore, all coordinates are relative to the screen, and all components are ex
 
 Frames are separated with a rectangle definition, defined by two coordinates for top-left and bottom-right of the region. Most plausible explanation is a rendering optimization where a framebuffer keeps a version with the sky and empty desert, and performs a blit operation to cover the previous sprite and avoid redrawing all the screen.
 
-Algorithm : 
+# Algorithm
+
 ```
 HEADER = READ_UINT16LE() // must be 0x0000 (animation header)
 TOTAL_ANIM_BYTES = READ_UINT16LE() // must be 0x033A (total bytes for animation)
@@ -37,5 +38,13 @@ ENDWHILE
 
 Comparing using the rectangle approach *almost* works, but the sprite at index 51 has a set of coordinates that are mistakenly interpreted as a rectangle. 
 As most of the animation follows the sprite order in the HSQ files, my hack was to set a `MAX_SPRITE_INDEX` variable to ensure sprites and rectangles are correctly differentiated.
+
+# File interpretation
+
+Yellow = header
+Orange = animation size
+Blue = sprite index
+Green = coordinates
+Pink = clear rectangle
 
 <img width="994" alt="image" src="https://github.com/user-attachments/assets/a9f23a21-4995-4fc3-b2b2-d4e81af578ee">
