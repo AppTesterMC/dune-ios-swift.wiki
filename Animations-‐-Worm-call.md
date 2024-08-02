@@ -1,3 +1,6 @@
+﻿<img width="640" alt="image" src="https://github.com/user-attachments/assets/d176bdad-dc9f-4420-b36d-aca5cafb3da2">
+
+
 Worm call animation relies on two sprite files : 
 - `SHAI.HSQ` contains 45 images and the color palette
 - `SHAI2.HSQ` contains 17 additional images
