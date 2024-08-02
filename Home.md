@@ -4,5 +4,5 @@
 
 - Characters
 - [Worm call](Worm-call)
-- [Deaths](Paul-death)
+- [Paul's death](Paul-death)
 - Night attack
