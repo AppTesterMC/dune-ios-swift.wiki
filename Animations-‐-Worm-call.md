@@ -10,21 +10,27 @@ Frames are separated with a rectangle definition, defined by two coordinates for
 
 Algorithm : 
 ```
-Read 2 UInt16 LE = must be 0x0000 (animation header)
-Read 2 UInt16 LE = must be 0x033A (total bytes for animation)
+HEADER = READ_UINT16LE() // must be 0x0000 (animation header)
+TOTAL_ANIM_BYTES = READ_UINT16LE() // must be 0x033A (total bytes for animation)
 MAX_SPRITE_INDEX = 0
 
 WHILE !EOF()
-    PEEK  4 Uint16 LE = X1, Y1, X2, Y2
+    X2 = READ_UINT16LE()
+    Y2 = READ_UINT16LE()
+    X2 = READ_UINT16LE()
+    Y2 = READ_UINT16LE()
     
+    // Test for rectangle
     IF X1 < Y1 AND X2 < Y2 AND X1 != MAX_SPRITE_INDEX + 1
        Clear the region with the rectangle coordinates
-       SEEK file to 8 bytes further
+       SEEK(-8)
        CONTINUE
     ENDIF
 
-    READ 3 UInt16 LE = X, Y, SPRITE_INDEX
-    Draw the sprite at the index with the coordinates
+    X = READ_UINT16LE()
+    Y = READ_UINT16LE()
+    SPRITE_INDEX = READ_UINT16LE()
+    Draw the sprite at SPRITE_INDEX with the coordinates X, Y
     MAX_SPRITE_INDEX = SPRITE_INDEX
 ENDWHILE
 ```
