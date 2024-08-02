@@ -37,3 +37,5 @@ ENDWHILE
 
 Comparing using the rectangle approach *almost* works, but the sprite at index 51 has a set of coordinates that are mistakenly interpreted as a rectangle. 
 As most of the animation follows the sprite order in the HSQ files, my hack was to set a `MAX_SPRITE_INDEX` variable to ensure sprites and rectangles are correctly differentiated.
+
+<img width="994" alt="image" src="https://github.com/user-attachments/assets/a9f23a21-4995-4fc3-b2b2-d4e81af578ee">
