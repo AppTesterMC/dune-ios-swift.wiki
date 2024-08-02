@@ -2,5 +2,7 @@
 
 ## Animations
 
-- Character animations
+- Characters
 - Worm call
+- Night attack
+- Deaths
