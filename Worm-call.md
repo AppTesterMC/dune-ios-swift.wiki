@@ -5,7 +5,7 @@ Worm call animation relies on two sprite files :
 - `SHAI.HSQ` contains 45 images and the color palette
 - `SHAI2.HSQ` contains 18 additional images
 
-Like all animations, definition can be found at the end of `SHAI.HSQ`. However, its format differs from characters, due to the size of the sprites used and how the animations must move across the screen.
+Animations definitions can be found at the end of `SHAI.HSQ`. However, its format differs from characters, due to the size of the sprites used and how the animations must move across the screen.
 
 Therefore, all coordinates are relative to the screen, and all components are expressed as an unsigned 16-bit integer (Long Endian). Sprite index go from 0 to 62, referring to either `SHAI1.HSQ` (0-44) or `SHAI2.HSQ` (45-62) sprites.
 
