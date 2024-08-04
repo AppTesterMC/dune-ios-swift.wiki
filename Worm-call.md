@@ -44,10 +44,10 @@ As most of the animation follows the sprite order in the HSQ files, my hack was 
 
 # File interpretation
 
-- Yellow = header
-- Orange = animation size
-- Blue = sprite index
-- Green = coordinates
-- Pink = clear rectangle
+- 🟨 = header
+- 🟧 = animation size
+- 🟦 = sprite index
+- 🟩 = coordinates (X,Y)
+- 🟪 = clear rectangle (X1,Y1,X2,Y2)
 
 <img width="994" alt="image" src="https://github.com/user-attachments/assets/a9f23a21-4995-4fc3-b2b2-d4e81af578ee">
