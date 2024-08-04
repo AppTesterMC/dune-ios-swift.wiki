@@ -2,8 +2,8 @@
 
 Paul's desert death animation relies on three different sprites, `DEATH1.HSQ` (26 sprites), `DEATH2.HSQ` (22 sprites) and `DEATH3.HSQ` (34 sprites).
 Animation definitions can be found at the end of `DEATH1.HSQ` after the frames and palette definitions. Like every animation, header contains:
-- 0x0000 indicating the beginning of an animation
-- 0x0308 representing representing the remaining bytes as an unsigned 16-bit integer 
+- 0x0000 indicating the beginning of an animation (2 bytes)
+- 0x0308 representing representing the remaining bytes (2 bytes, read as a UInt16 Long Endian)
 
 Animations frames are a set of images to draw together, each represented by a set of three UInt16 LE for sprite index, X position, and Y position. Each frame ends with a 0xFFFF marker.
 
