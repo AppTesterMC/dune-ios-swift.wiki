@@ -27,6 +27,7 @@ There are two specific tricks to handle:
 - 🟩 = coordinates (X,Y)
 - 🟪 = clear rectangle (X1,Y1,X2,Y2)
 
-<img width="992" alt="image" src="https://github.com/user-attachments/assets/3a4c729d-382e-400b-b5ef-8767b2ef65f8">
+<img width="990" alt="image" src="https://github.com/user-attachments/assets/fa391b4c-10b5-4e91-af7a-7c25278b4654">
+
 
 
