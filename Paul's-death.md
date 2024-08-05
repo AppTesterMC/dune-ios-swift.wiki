@@ -1,4 +1,4 @@
-<img width="640" alt="image" src="https://github.com/user-attachments/assets/750ab715-2736-4922-9d78-3da2edc01a32">
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/ec479a0e-180d-442f-960a-a97b4912ab9f">
 
 Paul's desert death animation relies on three different files, `DEATH1.HSQ` (26 sprites), `DEATH2.HSQ` (22 sprites) and `DEATH3.HSQ` (34 sprites).
 
