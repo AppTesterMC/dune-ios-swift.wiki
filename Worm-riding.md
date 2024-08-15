@@ -13,7 +13,7 @@ Finally, last part contains animations definitions.
 It's made of series of UINT16LE representing frame indexes. Each animation is terminated by a 0xFF marker byte. 
 Frame indexes start at 2 in the file, so make sure to substract 2 for each to have the correct frame referenced.
 
-## Algorithm
+# Algorithm
 
 ```
 // Skip first 88 bytes until that block is reverse-engineered :)
@@ -57,7 +57,7 @@ ENDWHILE
 ```
 
 
-## File interpretation
+# File interpretation
 
 - 🟦 = sprite index
 - 🟩 = coordinates (X,Y)
