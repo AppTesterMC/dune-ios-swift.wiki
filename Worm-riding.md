@@ -5,7 +5,7 @@ Worm riding animation relies on several sprites :
 
 The animation consists in sprites of different worm rings moved using a parallax effect to create depth.
 
-Animations are stored in a separate file in `VERBIN.HSQ`.
+Animations are stored in a separate file: `VERBIN.HSQ`.
 First 88 bytes are designed for an animation not identified yet.
 
 Then 39 frames are defined. Each frame is made of series of 3 bytes (sprite index, x, y) and terminated with a 0x0 byte, to the exception of the last frame.
