@@ -59,8 +59,16 @@ ENDWHILE
 
 ## File interpretation
 
-🟧 = animation size
-🟦 = sprite index
-🟩 = coordinates (X,Y)
+- 🟦 = sprite index
+- 🟩 = coordinates (X,Y)
+- 🟧 = frame end marker
 
 <img width="992" alt="image" src="https://github.com/user-attachments/assets/136b0481-e7d1-4cc3-a2a5-971165129eff">
+
+- 🟪 = frame index
+- 🟧 = animation end marker
+
+<img width="994" alt="image" src="https://github.com/user-attachments/assets/8fe97a45-6b3f-44c9-98b3-346a0bd47857">
+
+
+
