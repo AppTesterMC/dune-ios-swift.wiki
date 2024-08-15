@@ -1,7 +1,9 @@
 Worm riding animation relies on several sprites : 
 - `SKY.HSQ` is responsible for the sky and define the background palette
 - `DUNES.HSQ` is used for scrolling dunes and give a motion effect
-- `VER.HSQ` contains sprites for the worm ride (series of rings that give worm depth)
+- `VER.HSQ` contains sprites for the worm ride
+
+The animation consists in sprites of different worm rings moved using a parallax effect to create depth.
 
 Animations are stored in a separate file in `VERBIN.HSQ`.
 First 88 bytes are designed for an animation not identified yet.
