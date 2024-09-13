@@ -13,7 +13,12 @@ The uncompressed buffer contains:
 - 4 bytes for width, height, flags and rendering mode
 - the frame pixels
 
-The question is displayed using palette index 6 (brown) and text is taken from `COMMANDx.HSQ` (replace `x` with the language number). The sentence is at index 229 ("Which page of the manual can you see this picture?"), and waits for user input.
+
+The thumbnail index is chosen randomly between 0 and 29 and image is rendered at hardcoded coordinates (80, 35).
+
+The question is displayed at harcoded coordinates (24, 150) using palette index 6 (brown).
+Text is taken from `COMMANDx.HSQ` (replace `x` with the language number). The sentence is at index 229 ("Which page of the manual can you see this picture?"), and waits for user input.
+
 If the page number doesn't match the picture displayed, the game quits immediately with the following harcoded message: `Program aborted at the request of the protection comittee.`
 
 
