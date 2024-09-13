@@ -1,3 +1,5 @@
+
+
 Copy protection is used between the prologue and the main game phase. It asks the user to check for an image in the manual and input the correct page number.
 `PRT.HNM` provides 29 frames with thumbnails used in the manual.
 
@@ -10,3 +12,8 @@ The uncompressed buffer contains:
 - a palette definition with one or several 0xFF used as padding
 - 4 bytes for width, height, flags and rendering mode
 - the frame pixels
+
+The question is displayed using palette index 6 (brown) and text is taken from `COMMANDx.HSQ` (replace `x` with the language number). The sentence is at index 229 ("Which page of the manual can you see this picture?"), and waits for user input.
+If the page number doesn't match the picture displayed, the game quits immediately with the following harcoded message: `Program aborted at the request of the protection comittee.`
+
+
