@@ -8,12 +8,11 @@ Copy protection is used between the prologue and the main game phase. It asks th
 - 6-byte header containing the uncompressed and compressed frame size, and a salt value. The sum of the header bytes, truncated to 0xFF, must be equal to 0xAB (171)
 - compressed buffer that must be decoded using RLE algorithm
 
-The uncompressed buffer contains:
-- 2 bytes of padding
+An uncompressed thumbnail buffer contains a format similar to video frame:
+- 2 bytes (uncompressed frame size?)
 - a palette definition with one or several 0xFF used as padding
 - 4 bytes for width, height, flags and rendering mode
 - the frame pixels
-
 
 The thumbnail index is chosen randomly between 0 and 29 and image is rendered at hardcoded coordinates (80, 35).
 
