@@ -9,17 +9,16 @@
 - Night attack
 - Flight
 
-# UI
-
 # Videos 
 
 - [Logo](Logo)
 - [Copy protection](Copy-Protection)
 
+# Music
 
-# Transitions
+# Sound FX
 
-- Fade
-- Dissolve
-- Horizontal flip
-- Page flip
+# Game logic
+
+- Conditions
+- Dialogues
