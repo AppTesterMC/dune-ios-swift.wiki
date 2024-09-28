@@ -9,7 +9,17 @@
 - Night attack
 - Flight
 
+# UI
+
 # Videos 
 
 - [Logo](Logo)
 - [Copy protection](Copy-Protection)
+
+
+# Transitions
+
+- Fade
+- Dissolve
+- Horizontal flip
+- Page flip
