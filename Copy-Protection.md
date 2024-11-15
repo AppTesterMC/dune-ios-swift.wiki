@@ -21,6 +21,6 @@ The thumbnail index is chosen randomly between 0 and 29 and image is rendered at
 The question is displayed at harcoded coordinates (24, 150) using palette index 6 (brown).
 Text is taken from `COMMANDx.HSQ` (replace `x` with the language number). The sentence is at index 229 ("Which page of the manual can you see this picture?"), and waits for user input.
 
-If the page number doesn't match the picture displayed, the game quits immediately with the following harcoded message: `Program aborted at the request of the protection comittee.`
+If the page number doesn't match the picture displayed, the game quits immediately with the following hardcoded message: `Program aborted at the request of the protection comittee.`
 
 
