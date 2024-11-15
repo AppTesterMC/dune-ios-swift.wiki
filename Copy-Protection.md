@@ -1,6 +1,8 @@
 
 ![DuneCapture_1726233053 055371@3x](https://github.com/user-attachments/assets/6aa71d43-71fe-4a55-99eb-92acc1a5172e)
 
+![image](https://github.com/user-attachments/assets/2a9beafc-07ff-412f-b720-6d9887ba7846)
+
 Copy protection is used between the prologue and the main game phase. It asks the user to check for an image in the manual and input the correct page number.
 `PRT.HNM` provides 29 frames with thumbnails used in the manual.
 
