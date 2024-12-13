@@ -22,3 +22,8 @@
 
 - Conditions
 - Dialogues
+
+# Algorithms and techniques
+
+- [Compression](Compression)
+- [Noise generation](Noise-Generation)
