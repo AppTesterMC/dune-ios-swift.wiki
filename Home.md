@@ -27,3 +27,5 @@
 
 - [Compression](Compression)
 - [Noise generation](Noise-Generation)
+- [Line drawing](Line)
+- [Polygon drawing](Polygon)
