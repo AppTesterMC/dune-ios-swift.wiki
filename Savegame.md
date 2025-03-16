@@ -5,19 +5,22 @@ File name for saved games uses the format
 DUNE[game major version][game minor version]S[slot number].SAV
 ```
 
-Dune manages 5 slots for the game:
-- S0: restarts at the beginning (managed by game)
-- S1: first save slot for player
-- S2: second save slot for player
-- S3: last place visited by player (managed by game)
-- S4: last new sietch explored (managed by game)
-
-Saved game names are known to be the only way to know which version of the game is running.
-
 Five versions exist:
-| Version | Format | Date |
+| Version | Format | Date | Changes |
+| --- | --- | --- | --- |
+| v2.1 | Floppy | | |
+| v2.3 | Floppy | | |
+| v2.4 | Floppy | | |
+| v3.7 | PC-CD | | |
+| v3.8 | PC-CD | | |
+
+Saved game file names are known to be the only way to know which version of the game is running.
+
+Dune manages 5 slots for the game:
+| Filename | Type | Description |
 | --- | --- | --- |
-| v2.1 | Floppy | |
-| v2.3 | Floppy | |
-| v3.5 | PC-CD | |
-| v3.7 | PC-CD | |
+| DUNE21S0.SAV | Automatic | restarts at the beginning of the game |
+| DUNE21S1.SAV | Manual | user save slot #1 |
+| DUNE21S2.SAV | Manual | user save slot #2 |
+| DUNE21S3.SAV | Automatic | last place visited by player |
+| DUNE21S3.SAV | Automatic | last new sietch explored by player |
