@@ -1,3 +1,4 @@
+
 # Sprites
 
 ## Animations
@@ -22,6 +23,7 @@
 
 - Conditions
 - Dialogues
+- Savegame
 
 # Algorithms and techniques
 
