@@ -6,7 +6,7 @@ DUNE[game major version][game minor version]S[slot number].SAV
 ```
 
 Five versions exist:
-| Version | Format | Date | Changes |
+| Version | Format | Release Date | Changes |
 | --- | --- | --- | --- |
 | v2.1 | Floppy | | |
 | v2.3 | Floppy | | |
