@@ -49,8 +49,8 @@ Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
 
 | Name | Size | Description |
 | --- | --- | --- |
-| Location prefix | 1 byte | |
-| Location suffix | 1 byte | |
+| Location prefix | 1 byte | See table of prefixes below |
+| Location suffix | 1 byte | See table of suffixes below |
 | *Unidentified* | 6 bytes | |
 | Appearance | 1 byte | |
 | Troop ID | 1 byte | |
@@ -70,3 +70,54 @@ Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
 | Water | 1 byte | |
 
 ### Troops
+
+
+# Appendices
+
+## Table of location names
+
+### Prefixes
+
+| Value | Name |
+| --- | --- |
+| 0x01 | Arrakeen |
+| 0x02 | Carthag |
+| 0x03 | Tuono |
+| 0x04 | Habbanya |
+| 0x05 | Oxtyn |
+| 0x06 | Tsympo |
+| 0x07 | Bledan |
+| 0x08 | Ergsun |
+| 0x09 | Haga |
+| 0x0A | Cielago |
+| 0x0B | Sihaya |
+| 0x0C | Celimyn |
+
+### Suffixes
+
+| Value | Name |
+| --- | --- |
+| 0x03 | Tabr |
+| 0x04 | Timin |
+| 0x05 | Tuek |
+| 0x06 | Harg |
+| 0x07 | Clam |
+| 0x08 | Tsymyn |
+| 0x09 | Siet |
+| 0x0A | Pyons |
+| 0x0B | Pyort |
+
+## Table of status flags
+
+| Flag | Description |
+| --- | --- |
+| 0x00 | Visible sietch/village/palace |
+| 0x01 | Vegetation present (no more spice mining possible) |
+| 0x02 | in battle |
+| 0x04 | _Unknown_ |
+| 0x08 | _Unknown_ |
+| 0x10 | See the inventory of the sietch |
+| 0x20 | Wind-trap constructed |
+| 0x40 | Area of sietch has been prospected |
+| 0x80 | Sietch has not been discovered |
+
