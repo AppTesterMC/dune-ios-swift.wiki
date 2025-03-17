@@ -50,8 +50,8 @@ Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
 
 | Name | Size | Description |
 | --- | --- | --- |
-| Location prefix | 1 byte | See table of prefixes below |
-| Location suffix | 1 byte | See table of suffixes below |
+| Location prefix | 1 byte | See [table of prefixes](#prefixes) below |
+| Location suffix | 1 byte | See [table of suffixes](#suffixes) below |
 | *Unidentified* | 6 bytes | |
 | Appearance | 1 byte | |
 | Troop ID | 1 byte | |
