@@ -8,10 +8,10 @@ DUNE[game major version][game minor version]S[slot number].SAV
 Five versions exist:
 | Version | Format | Release Date | Changes |
 | --- | --- | --- | --- |
-| v2.1 | Floppy | | |
-| v2.3 | Floppy | | |
+| v2.1 | Floppy | April 13, 1992| Release version |
+| v2.3 | Floppy | June 19, 1992| Larger font file,  |
 | v2.4 | Floppy | | |
-| v3.7 | PC-CD | | |
+| v3.7 | PC-CD | June 22, 1993 | CD-ROM release, featuring footage from the David Lynch movie, voice-acting for all speaking roles, and highly improved, 3D-rendered travelling and location screens. |
 | v3.8 | PC-CD | | |
 
 Saved game file names are known to be the only way to know which version of the game is running.
