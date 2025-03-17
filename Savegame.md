@@ -26,5 +26,23 @@ Dune creates 5 slots for the game during installation:
 | DUNE21S3.SAV | Automatic | last place visited by player |
 | DUNE21S3.SAV | Automatic | last new sietch explored by player |
 
-# Format description
+# SAV file format
 
+## File decompression
+
+SAV file format uses RLE compression. Compressed bytes are defined with 3 bytes: 
+- `F7` marks the beginning
+- Second byte is the number of occurences to uncompress
+- Third byte is the value to recreate
+
+Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
+
+## Format descriptors
+
+### Header
+
+### Game state
+
+### Sietches
+
+### Troops
