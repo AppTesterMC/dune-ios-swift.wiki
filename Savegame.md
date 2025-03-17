@@ -16,7 +16,8 @@ Five versions exist:
 
 Saved game file names are known to be the only way to know which version of the game is running.
 
-Dune manages 5 slots for the game:
+Dune creates 5 slots for the game during installation:
+
 | Filename | Type | Description |
 | --- | --- | --- |
 | DUNE21S0.SAV | Automatic | restarts at the beginning of the game |
