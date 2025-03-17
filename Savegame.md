@@ -43,6 +43,30 @@ Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
 
 ### Game state
 
-### Sietches
+### Locations
+
+70 locations (palaces, forts and sietches) are defined in the file.
+
+| Name | Size | Description |
+| --- | --- | --- |
+| Location prefix | 1 byte | |
+| Location suffix | 1 byte | |
+| *Unidentified* | 6 bytes | |
+| Appearance | 1 byte | |
+| Troop ID | 1 byte | |
+| Status | 1 byte | |
+| *Unidentified* | 5 bytes | |
+| Spice field ID | 1 byte | |
+| *Unidentified* | 1 byte | |
+| Spice density | 1 byte | |
+| *Unidentified* | 1 byte | |
+| Harvesters | 1 byte | |
+| Ornithopters | 1 byte | |
+| Knives | 1 byte | |
+| Guns | 1 byte | |
+| Weirding modules | 1 byte | |
+| Atomics | 1 byte | |
+| Bulbs | 1 byte | |
+| Water | 1 byte | |
 
 ### Troops
