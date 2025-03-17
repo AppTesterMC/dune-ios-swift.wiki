@@ -14,7 +14,8 @@ Five versions of the game exist, with a specific saved game set of files for eac
 | v3.7 | PC-CD | June 22, 1993 | CD-ROM release, featuring footage from the David Lynch movie, voice-acting for all speaking roles, and highly improved, 3D-rendered travelling and location screens. | DUNE37Sx.SAV |
 | v3.8 | PC-CD | 1995 | Re-released under the "Sold Out" budget brand. Fixes and improvements unknown. | DUNE38Sx.SAV |
 
-File names are known to be the only way to know which version of the game is running.
+> [!NOTE]
+> File names is the only way to know which version of the game is running.
 
 Dune creates five slots for the game during installation:
 
