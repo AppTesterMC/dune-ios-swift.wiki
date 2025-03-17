@@ -107,13 +107,13 @@ Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
 | 0x0A | Pyons |
 | 0x0B | Pyort |
 
-## Table of status flags
+## Table of statuses flags
 
 | Flag | Description |
 | --- | --- |
 | 0x00 | Visible sietch/village/palace |
 | 0x01 | Vegetation present (no more spice mining possible) |
-| 0x02 | in battle |
+| 0x02 | In battle |
 | 0x04 | _Unknown_ |
 | 0x08 | _Unknown_ |
 | 0x10 | See the inventory of the sietch |
