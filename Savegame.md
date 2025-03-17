@@ -1,4 +1,4 @@
-# Saved games files
+# Filename
 
 File name for saved games uses the format 
 ```
@@ -25,3 +25,6 @@ Dune creates 5 slots for the game during installation:
 | DUNE21S2.SAV | Manual | user save slot #2 |
 | DUNE21S3.SAV | Automatic | last place visited by player |
 | DUNE21S3.SAV | Automatic | last new sietch explored by player |
+
+# Format description
+
