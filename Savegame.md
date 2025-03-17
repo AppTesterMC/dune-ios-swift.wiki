@@ -5,7 +5,7 @@ File name for saved games uses the format
 DUNE[game major version][game minor version]S[slot number].SAV
 ```
 
-Five versions exist:
+Five versions of the game exist, with a specific saved game set of files for each:
 | Version | Format | Release Date | Changes | Filename format |
 | --- | --- | --- | --- | --- |
 | v2.1 | Floppy | April 13, 1992| Initial release version | DUNE21Sx.SAV |
@@ -16,7 +16,7 @@ Five versions exist:
 
 File names are known to be the only way to know which version of the game is running.
 
-Dune creates 5 slots for the game during installation:
+Dune creates five slots for the game during installation:
 
 | Filename | Type | Description |
 | --- | --- | --- |
