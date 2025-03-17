@@ -98,6 +98,7 @@ Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
 
 | Value | Name |
 | --- | --- |
+| 0x03 | _No suffix_ |
 | 0x03 | Tabr |
 | 0x04 | Timin |
 | 0x05 | Tuek |
