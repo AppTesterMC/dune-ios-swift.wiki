@@ -1,6 +1,6 @@
 # Filename
 
-File name for saved games uses the format 
+Dune saved gamed use the following naming convention:
 ```
 DUNE[game major version][game minor version]S[slot number].SAV
 ```
