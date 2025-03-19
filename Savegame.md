@@ -85,13 +85,18 @@ Each troop is a structure containing 27 bytes (once decompressed).
 | Next Troop ID | 1 byte | Refers to the next troop is several in the same sietch. Last troop has next ID = 0x00 |
 | Position | 1 byte | See table of [troop positions](#troop-positions) |
 | Occupation | 1 byte | See table of [troop occupations](#troop-occupations) |
+| _Unknown_ | 2 bytes | _Same for each troop staying in same sietches_ |
 | GPS location | 4 bytes | Coordinates on the map |
-| Message | 1 byte | See table of [troop messages](#troop-messages) |
+| _Unknown_ | 8 bytes | _Related to troop activities_ |
+| Dissatisfaction | 1 byte | For some bytes, troop refuse to work ([0xFF] by example) |
+| Speech message | 1 byte | See table of [troop messages](#troop-messages) |
+| Miss You message | 1 byte | _Unknown_ |
 | Motivation | 1 byte | 0x00 to 0x64 (0x64 or above is 100% motivation) |
 | Spice skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
 | Army skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
 | Ecology skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
 | Equipment | 1 byte | See table of [equipment flags](#troop-equipment) |
+| Population | 1 byte | Population value divided by 10 (0xFF = 2550 people) |
 
 
 # Appendices
