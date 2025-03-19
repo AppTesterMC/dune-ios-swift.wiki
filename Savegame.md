@@ -83,7 +83,16 @@ Each troop is a structure containing 27 bytes (once decompressed).
 | --- | --- | --- |
 | Troop ID | 1 byte |  |
 | Next Troop ID | 1 byte | Refers to the next troop is several in the same sietch. Last troop has next ID = 0x00 |
-| Position | 1 byte | See table of [troop positions](#Troop positions) |
+| Position | 1 byte | See table of [troop positions](#troop-positions) |
+| Occupation | 1 byte | See table of [troop occupations](#troop-occupations) |
+| GPS location | 4 bytes | See table of [troop messages](#troop-messages) |
+| Message | 1 byte |  |
+| Motivation | 1 byte | 0x00 to 0x64 (0x64 or above is 100% motivation) |
+| Spice skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
+| Army skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
+| Ecology skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
+| Equipment | 1 byte | See table of [equipment flags](#troop-equipment) |
+
 
 # Appendices
 
@@ -149,3 +158,61 @@ Each troop is a structure containing 27 bytes (once decompressed).
 | 0x08 | Sietch - North |
 | Other | Various positions around the sietch |
 
+## Troop occupations
+
+> [!NOTE]
+> Seems like like [0x00]->[0x0F] upper list jobs
+
+| Value | Description |
+| --- | --- |
+| 0x00 | Spice mining |
+| 0x01 | Spice prospecting |
+| 0x02 | Waiting orders |
+| 0x03 | Spice miners going to search equipment |
+| 0x04 | Military training |
+| 0x05 | Espionage |
+| 0x06 | Attacking |
+| 0x07 | Militaries going to search equipment |
+| 0x08 | Irrigation & Tree care |
+| 0x09 | Wind-trap assembly |
+| 0x0A | Bulb growing |
+| 0x0B | Ecologists going to search equipment |
+| 0x0C | Blue harkonnen spice mining |
+| 0x0D | Blue harkonnen prospecting |
+| 0x0E | Blue harkonnen waiting orders |
+| 0x0F | Blue harkonnen spice miners going to search equipment |
+| 0x10 to 0x1F | Upper jobs finished |
+| 0x1F | Blue harkonnen militaries going to search equipment (CD: 150K/sec in text ^^) |
+| 0x20 | Spice mining - No more orders to give |
+| 0x21 | Troop prospecting captured - No more orders to give |
+| 0x22 | Troop apologize for been captured |
+| 0x23 | Spice miners going to search a spice harvester - No more orders to give |
+| 0x40 to 0x7F | Moving to another place |
+| 0x80 to 0x9F | Not yet hired |
+| 0xA0 to 0xFF | Complain about slaving by harkonnen |
+
+## Troop messages
+
+| Flag | Description |
+| --- | --- |
+| 0x01 | _Unknown_ |
+| 0x02 | Gives the message that a small troop has merged with this troop |
+| 0x04 | Troop is ill |
+| 0x08 | _Unknown_ |
+| 0x10 | Gives the message that a fortress has been transformed into a sietch |
+| 0x20 | Spice skill showing in troop characteristics |
+| 0x40 | Army skill showing in troop characteristics |
+| 0x80 | Ecology skill showing in troop characteristics |
+
+## Troop equipment
+
+| Flag | Description |
+| --- | --- |
+| 0x01 | Not assigned | 
+| 0x02 | Bulb |
+| 0x04 | Atomic weapon |
+| 0x08 | Weirding modules |
+| 0x10 | Laser guns |
+| 0x20 | Krys knives |
+| 0x40 | Ornithopter |
+| 0x80 | Spice harvester |
