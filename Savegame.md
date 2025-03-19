@@ -48,6 +48,8 @@ Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
 
 70 locations (palaces, forts and sietches) are defined in the file.
 
+Each location is a structure containing 28 bytes.
+
 | Name | Size | Description |
 | --- | --- | --- |
 | Location prefix | 1 byte | See [table of prefixes](#prefixes) below |
