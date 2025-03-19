@@ -96,7 +96,7 @@ Each troop is a structure containing 27 bytes (once decompressed).
 | *Unidentified* | 2 bytes | _Same for each troop staying in same sietches_ |
 | GPS location | 4 bytes | Coordinates on the map |
 | *Unidentified* | 8 bytes | _Related to troop activities_ |
-| Dissatisfaction | 1 byte | For some bytes, troop refuse to work ([0xFF] by example) |
+| Dissatisfaction | 1 byte | For some bytes, troop refuse to work (0xFF for example) |
 | Speech message | 1 byte | See table of [troop messages](#troop-messages) |
 | Miss You message | 1 byte | *Unidentified* |
 | Motivation | 1 byte | 0x00 to 0x64 (0x64 or above is 100% motivation) |
