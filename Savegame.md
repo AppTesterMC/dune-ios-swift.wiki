@@ -85,8 +85,8 @@ Each troop is a structure containing 27 bytes (once decompressed).
 | Next Troop ID | 1 byte | Refers to the next troop is several in the same sietch. Last troop has next ID = 0x00 |
 | Position | 1 byte | See table of [troop positions](#troop-positions) |
 | Occupation | 1 byte | See table of [troop occupations](#troop-occupations) |
-| GPS location | 4 bytes | See table of [troop messages](#troop-messages) |
-| Message | 1 byte |  |
+| GPS location | 4 bytes | Coordinates on the map |
+| Message | 1 byte | See table of [troop messages](#troop-messages) |
 | Motivation | 1 byte | 0x00 to 0x64 (0x64 or above is 100% motivation) |
 | Spice skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
 | Army skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
