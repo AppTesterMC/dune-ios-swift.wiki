@@ -48,7 +48,7 @@ Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
 
 70 locations (palaces, forts and sietches) are defined in the file.
 
-Each location is a structure containing 28 bytes.
+Each location is a structure containing 28 bytes (once decompressed).
 
 | Name | Size | Description |
 | --- | --- | --- |
@@ -74,10 +74,20 @@ Each location is a structure containing 28 bytes.
 
 ### Troops
 
+67 troops are defined in the savegame file.
+
+Each troop is a structure containing 27 bytes (once decompressed).
+
+
+| Name | Size | Description |
+| --- | --- | --- |
+| Troop ID | 1 byte |  |
+| Next Troop ID | 1 byte | Refers to the next troop is several in the same sietch. Last troop has next ID = 0x00 |
+| Position | 1 byte | See table of [troop positions](#Troop positions) |
 
 # Appendices
 
-## Table of location names
+## Location names
 
 ### Prefixes
 
@@ -111,7 +121,7 @@ Each location is a structure containing 28 bytes.
 | 0x0A | Pyons |
 | 0x0B | Pyort |
 
-## Table of statuses flags
+## Statuses flags
 
 | Flag | Description |
 | --- | --- |
@@ -124,4 +134,18 @@ Each location is a structure containing 28 bytes.
 | 0x20 | Wind-trap constructed |
 | 0x40 | Area of sietch has been prospected |
 | 0x80 | Sietch has not been discovered |
+
+## Troop positions
+
+| Value | Description |
+| --- | --- |
+| 0x01 | Sietch - South |
+| 0x02 | Sietch - South-East |
+| 0x03 | Sietch - South-West |
+| 0x04 | Sietch - East |
+| 0x05 | Sietch - West |
+| 0x06 | Sietch - North-East |
+| 0x07 | Sietch - North-West |
+| 0x08 | Sietch - North |
+| Other | Various positions around the sietch |
 
