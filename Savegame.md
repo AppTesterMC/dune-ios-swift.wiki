@@ -42,7 +42,15 @@ Example: `F7 04 C4` must be decompressed to `C4C4C4C4`.
 
 ### Header
 
+**TO BE DEFINED**
+
+### Map state
+
+**TO BE DEFINED**
+
 ### Game state
+
+**TO BE DEFINED**
 
 ### Locations
 
