@@ -54,23 +54,23 @@ Each location is a structure containing 28 bytes (once decompressed).
 | --- | --- | --- |
 | Location prefix | 1 byte | See [table of prefixes](#prefixes) below |
 | Location suffix | 1 byte | See [table of suffixes](#suffixes) below |
-| *Unidentified* | 6 bytes | |
-| Appearance | 1 byte | |
-| Troop ID | 1 byte | |
-| Status | 1 byte | |
-| *Unidentified* | 5 bytes | |
-| Spice field ID | 1 byte | |
-| *Unidentified* | 1 byte | |
-| Spice density | 1 byte | |
-| *Unidentified* | 1 byte | |
-| Harvesters | 1 byte | |
-| Ornithopters | 1 byte | |
-| Knives | 1 byte | |
-| Guns | 1 byte | |
-| Weirding modules | 1 byte | |
-| Atomics | 1 byte | |
-| Bulbs | 1 byte | |
-| Water | 1 byte | |
+| *Unidentified* | 6 bytes | *Unidentified* |
+| Appearance | 1 byte | *Unidentified* |
+| Troop ID | 1 byte | Reference to troop. See [Troops](#troops) below |
+| Status | 1 byte | See [table of statuses](#statuses) |
+| *Unidentified* | 5 bytes | *Unidentified* |
+| Spice field ID | 1 byte | *Unidentified* |
+| *Unidentified* | 1 byte | *Unidentified* |
+| Spice density | 1 byte | 0x00 to 0xFA for spice density |
+| *Unidentified* | 1 byte | *Unidentified* |
+| Harvesters | 1 byte | Number of harvesters |
+| Ornithopters | 1 byte | Number of ornithopter |
+| Knives | 1 byte | Number of knives |
+| Guns | 1 byte | Number of guns |
+| Weirding modules | 1 byte | Number of weirding modules |
+| Atomics | 1 byte | Number of atomics |
+| Bulbs | 1 byte | Number of bulbs |
+| Water | 1 byte | Water supply amount |
 
 ### Troops
 
@@ -81,16 +81,16 @@ Each troop is a structure containing 27 bytes (once decompressed).
 
 | Name | Size | Description |
 | --- | --- | --- |
-| Troop ID | 1 byte |  |
+| Troop ID | 1 byte | Troop unique identifier |
 | Next Troop ID | 1 byte | Refers to the next troop is several in the same sietch. Last troop has next ID = 0x00 |
 | Position | 1 byte | See table of [troop positions](#troop-positions) |
 | Occupation | 1 byte | See table of [troop occupations](#troop-occupations) |
-| _Unknown_ | 2 bytes | _Same for each troop staying in same sietches_ |
+| *Unidentified* | 2 bytes | _Same for each troop staying in same sietches_ |
 | GPS location | 4 bytes | Coordinates on the map |
-| _Unknown_ | 8 bytes | _Related to troop activities_ |
+| *Unidentified* | 8 bytes | _Related to troop activities_ |
 | Dissatisfaction | 1 byte | For some bytes, troop refuse to work ([0xFF] by example) |
 | Speech message | 1 byte | See table of [troop messages](#troop-messages) |
-| Miss You message | 1 byte | _Unknown_ |
+| Miss You message | 1 byte | *Unidentified* |
 | Motivation | 1 byte | 0x00 to 0x64 (0x64 or above is 100% motivation) |
 | Spice skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
 | Army skill | 1 byte | 0x00 to 0x5F (0x5F is expert) |
@@ -135,7 +135,7 @@ Each troop is a structure containing 27 bytes (once decompressed).
 | 0x0A | Pyons |
 | 0x0B | Pyort |
 
-## Statuses flags
+## Statuses
 
 | Flag | Description |
 | --- | --- |
