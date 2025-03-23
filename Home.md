@@ -24,6 +24,7 @@
 - Conditions
 - Dialogues
 - [Savegame](Savegame)
+- [Game phases](Game-Phases)
 
 # Algorithms and techniques
 
