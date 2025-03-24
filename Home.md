@@ -21,6 +21,9 @@
 
 # :sound: Sound FX
 
+- Game sounds
+- Sound file format
+
 # :game_die: Game logic
 
 - Conditions
