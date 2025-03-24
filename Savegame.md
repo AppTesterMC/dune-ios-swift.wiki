@@ -2,17 +2,21 @@
 
 Dune saved gamed use the following naming convention:
 ```
-DUNE[game major version][game minor version]S[slot number].SAV
+DUNE[x][y]S[z].SAV
 ```
+Where:
+- `x` is the game major version number
+- `y` is the game minor version number
+- `z` is the saved game slot number
 
 Five versions of the game exist, with a specific saved game set of files for each:
 | Version | Filename format |
 | --- | --- |
-| v2.1 | DUNE21S__x__.SAV |
-| v2.3 | DUNE23Sx.SAV |
-| v2.4 | DUNE24Sx.SAV |
-| v3.7 | DUNE37Sx.SAV |
-| v3.8 | DUNE38Sx.SAV |
+| v2.1 | DUNE21S`z`.SAV |
+| v2.3 | DUNE23S`z`.SAV |
+| v2.4 | DUNE24S`z`.SAV |
+| v3.7 | DUNE37S`z`.SAV |
+| v3.8 | DUNE38S`z`.SAV |
 
 > [!NOTE]
 > File names is the only way to know which version of the game is running.
