@@ -15,7 +15,7 @@
 - [Logo](Logo)
 - [Copy protection](Copy-Protection)
 
-# Music
+# :musical_keyboard: Music
 
 # Sound FX
 
