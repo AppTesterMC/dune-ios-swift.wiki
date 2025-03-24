@@ -1,5 +1,5 @@
 
-# Sprites
+# :space_invader: Sprites
 
 ## Animations
 
