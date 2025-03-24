@@ -28,8 +28,8 @@ Dune creates five slots for the game during installation:
 | DUNE`xy`S0.SAV | Automatic | restarts at the beginning of the game |
 | DUNE`xy`S1.SAV | Manual | user save slot #1 |
 | DUNE`xy`S2.SAV | Manual | user save slot #2 |
-| DUNE`xy`S3.SAV | Automatic | last place visited by player |
-| DUNE`xy`S3.SAV | Automatic | last new sietch explored by player |
+| DUNE`xy`S4.SAV | Automatic | last place visited by player |
+| DUNE`xy`S5.SAV | Automatic | last new sietch explored by player |
 
 # SAV file format
 
