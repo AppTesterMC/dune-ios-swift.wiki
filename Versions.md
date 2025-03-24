@@ -1,5 +1,5 @@
 
-Cryo Interactives's Dune has five known releases of the game:
+Cryo Interactives's Dune has five known PC releases for the game:
 
 | Version | Format | Release Date | Changes |
 | --- | --- | --- | --- |
