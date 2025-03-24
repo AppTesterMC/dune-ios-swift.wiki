@@ -106,6 +106,13 @@ Each troop is a structure containing 27 bytes (once decompressed).
 | Equipment | 1 byte | See table of [equipment flags](#troop-equipment) |
 | Population | 1 byte | Population value divided by 10 (0xFF = 2550 people) |
 
+### NPC
+
+**TO DO**
+
+### Smugglers
+
+**TO DO**
 
 # Appendices
 
