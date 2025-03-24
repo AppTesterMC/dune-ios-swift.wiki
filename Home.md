@@ -17,7 +17,7 @@
 
 # :musical_keyboard: Music
 
-# Sound FX
+# :sound: Sound FX
 
 # Game logic
 
