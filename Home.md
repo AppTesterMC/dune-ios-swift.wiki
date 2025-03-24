@@ -25,6 +25,7 @@
 - Dialogues
 - [Savegame](Savegame)
 - [Game phases](Game-Phases)
+- [Game versions](Versions)
 
 # Algorithms and techniques
 
