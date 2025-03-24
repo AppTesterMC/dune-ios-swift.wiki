@@ -19,6 +19,9 @@
 
 # :musical_keyboard: Music
 
+- Game songs
+- Music file format
+
 # :sound: Sound FX
 
 - Game sounds
