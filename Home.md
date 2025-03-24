@@ -27,7 +27,7 @@
 - [Game phases](Game-Phases)
 - [Game versions](Versions)
 
-# Algorithms and techniques
+# :bulb: Algorithms and techniques
 
 - [Compression](Compression)
 - [Noise generation](Noise-Generation)
