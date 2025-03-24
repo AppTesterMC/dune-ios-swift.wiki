@@ -19,12 +19,12 @@
 
 # :musical_keyboard: Music
 
-- Game songs
+- [Game songs](Songs)
 - Music file format
 
 # :sound: Sound FX
 
-- Game sounds
+- [Game sounds](Sounds)
 - Sound file format
 
 # :game_die: Game logic
