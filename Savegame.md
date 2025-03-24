@@ -8,7 +8,7 @@ DUNE[game major version][game minor version]S[slot number].SAV
 Five versions of the game exist, with a specific saved game set of files for each:
 | Version | Filename format |
 | --- | --- |
-| v2.1 | DUNE21Sx.SAV |
+| v2.1 | DUNE21S__x__.SAV |
 | v2.3 | DUNE23Sx.SAV |
 | v2.4 | DUNE24Sx.SAV |
 | v3.7 | DUNE37Sx.SAV |
