@@ -30,7 +30,7 @@
 - Dialogues
 - [Savegame](Savegame)
 - [Game phases](Game-Phases)
-- [Game versions](Versions)
+- [Released versions](Versions)
 
 # :bulb: Algorithms and techniques
 
