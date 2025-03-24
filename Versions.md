@@ -2,7 +2,7 @@
 Cryo Interactives's Dune has five known releases of the game:
 
 | Version | Format | Release Date | Changes |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | v2.1 | :floppy_disk: | April 13, 1992| Initial release version |
 | v2.3 | :floppy_disk: | June 19, 1992 | Fixes and improvements unknown. |
 | v2.4 | :floppy_disk: | ? | Fixes and improvements unknown. |
