@@ -19,7 +19,7 @@
 
 # :sound: Sound FX
 
-# Game logic
+# :game_dice: Game logic
 
 - Conditions
 - Dialogues
