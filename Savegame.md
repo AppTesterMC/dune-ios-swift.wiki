@@ -8,11 +8,11 @@ DUNE[game major version][game minor version]S[slot number].SAV
 Five versions of the game exist, with a specific saved game set of files for each:
 | Version | Format | Release Date | Changes | Filename format |
 | --- | --- | --- | --- | --- |
-| v2.1 | Floppy | April 13, 1992| Initial release version | DUNE21Sx.SAV |
-| v2.3 | Floppy | June 19, 1992 | Fixes and improvements unknown. | DUNE23Sx.SAV |
-| v2.4 | Floppy | ? | Fixes and improvements unknown. | DUNE24Sx.SAV |
-| v3.7 | PC-CD | June 22, 1993 | CD-ROM release, featuring footage from the David Lynch movie, voice-acting for all speaking roles, and highly improved, 3D-rendered travelling and location screens. | DUNE37Sx.SAV |
-| v3.8 | PC-CD | 1995 | Re-released under the "Sold Out" budget brand. Fixes and improvements unknown. | DUNE38Sx.SAV |
+| v2.1 | :floppy_disk: | April 13, 1992| Initial release version | DUNE21Sx.SAV |
+| v2.3 | :floppy_disk: | June 19, 1992 | Fixes and improvements unknown. | DUNE23Sx.SAV |
+| v2.4 | :floppy_disk: | ? | Fixes and improvements unknown. | DUNE24Sx.SAV |
+| v3.7 | :cd: | June 22, 1993 | CD-ROM release, featuring footage from the David Lynch movie, voice-acting for all speaking roles, and highly improved, 3D-rendered travelling and location screens. | DUNE37Sx.SAV |
+| v3.8 | :cd: | 1995 | Re-released under the "Sold Out" budget brand. Fixes and improvements unknown. | DUNE38Sx.SAV |
 
 > [!NOTE]
 > File names is the only way to know which version of the game is running.
