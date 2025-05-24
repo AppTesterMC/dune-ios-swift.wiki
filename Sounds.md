@@ -2,7 +2,8 @@
 
 Dune (floppy version) uses 11 sound FX files.
 
-Files are compressed in HSQ format, and decoded file uses Creative Voice format (.VOC)
+Files are compressed in HSQ format, and decoded files are Creative Voice format (.VOC).
+Format relies on Creative Voice v1.10.
 
 ## List of files
 
