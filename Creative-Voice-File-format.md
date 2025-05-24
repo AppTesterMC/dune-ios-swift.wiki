@@ -13,7 +13,8 @@ Files usually have .VOC extension and are still supported by a few players like 
 
 | Type | Size | Name | Comments |
 | --- | --- | --- | --- | 
-| String | 20 bytes | Signature | Should be "Creative Voice File\x1A" |
+| CHAR[] | 19 bytes | Signature | "Creative Voice File" |
+| UINT8 | 1 byte | EOF | 0x1A used to abort printing of file |
 | UINT16LE | 2 bytes | Header size | Should be 26, includes the 20 bytes of the format name |
 | UINT16 | 2 bytes | Version | Higher-order byte is major version, Lowest-order byte is the minor revision. |
 | UINT16LE | 2 bytes | Checksum | See below |
