@@ -25,6 +25,26 @@ CHECKSUM = (~VERSION + 0X1234) & 0xFFFF
 
 # Data blocks
 
+Following the header are a series of data blocks.
 
+Each block is identified by a 4 byte header:
+- 1 byte for the block type identifier
+- 3 bytes for the data size
+
+The following blocks are supported on v1.10:
+
+| Block ID | Name |
+| --- | --- | 
+| 0x00 | Termination |
+| 0x01 | Sound data | 
+| 0x02 | Sound data continued |
+| 0x03 | Silence | 
+| 0x04 | Marker | 
+| 0x05 | String | 
+| 0x06 | Repetition start | 
+| 0x07 | Repetition end |
+| 0x08 | Unused on Dune | 
+| 0x09 | Unused on Dune | 
+ 
 
 
