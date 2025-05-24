@@ -44,8 +44,6 @@ The following blocks are supported on v1.10:
 | 0x05 | String | 
 | 0x06 | Repetition start | 
 | 0x07 | Repetition end |
-| 0x08 | Unused on Dune | 
-| 0x09 | Unused on Dune | 
  
 
 
