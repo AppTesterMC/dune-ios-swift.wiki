@@ -45,16 +45,22 @@ The following blocks are supported on v1.10:
 | 0x06 | Loop start | 
 | 0x07 | Loop end |
  
-### Termination
+## Termination
 
-### Sound data
+Termination is the data block the end of the file.
+It does not contain any extra data.
 
-### Silence
+## Sound data
 
-### Marker
+## Silence
 
-### String
+## Marker
 
-### Loop start
+## String
 
-### Loop end
+## Loop start
+
+## Loop end
+
+Block marks the end of a loop.
+It does not contain any extra data.
