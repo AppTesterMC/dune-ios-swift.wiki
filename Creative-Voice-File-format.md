@@ -1,5 +1,13 @@
 Creative Voice is an audio sound format created by Creative Labs.
-On floppy version, Dune uses VOC format revision v1.10 (0x010A) and v1.20 (0x0114).
+
+Files usually have .VOC extension and are still supported by a few players like [VLC](https://www.videolan.org/vlc/) or [Audacity](https://www.audacityteam.org/).
+
+# Format versions
+
+| Platform | VOC revision |
+| --- | --- |
+| Floppy | v1.10 (0x010A) |
+| PC-CD | v1.20 (0x0114) |
 
 # Header
 
