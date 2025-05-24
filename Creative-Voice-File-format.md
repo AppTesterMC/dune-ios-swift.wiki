@@ -42,8 +42,19 @@ The following blocks are supported on v1.10:
 | 0x03 | Silence | 
 | 0x04 | Marker | 
 | 0x05 | String | 
-| 0x06 | Repetition start | 
-| 0x07 | Repetition end |
+| 0x06 | Loop start | 
+| 0x07 | Loop end |
  
+### Termination
 
+### Sound data
 
+### Silence
+
+### Marker
+
+### String
+
+### Loop start
+
+### Loop end
