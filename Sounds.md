@@ -6,13 +6,13 @@ Files are compressed in HSQ format, and decoded file uses Creative Voice format 
 
 ## List of files
 
-| File | Description | Compressed |
+| File | Description | HSQ Compressed |
 | --- | --- | --- |
 | SD1.HSQ |  | YES |
 | SD2.HSQ | Book page turn | YES |
 | SD3.HSQ | Attack explosions | YES |
 | SD4.HSQ | Water drop in the cave | YES |
-| SD5.HSQ | Harvester | YES |
+| SD5.HSQ | Harvester | NO |
 | SD6.HSQ | Ornithopter | YES |
 | SD7.HSQ | | YES |
 | SD8.HSQ | Worm call  | YES |
