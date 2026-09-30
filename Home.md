@@ -1,4 +1,6 @@
 
+# Welcome to the Dune iOS wiki!
+
 # :space_invader: Sprites
 
 ## Animations
@@ -33,6 +35,7 @@
 - Dialogues
 - [Savegame](Savegame)
 - [Game phases](Game-Phases)
+- [Findings and research](Findings-Research)
 - [Released versions](Versions)
 
 # :bulb: Algorithms and techniques
