@@ -17,6 +17,7 @@ Five versions of the game exist, with a specific saved game set of files for eac
 | v2.4 | DUNE24S`z`.SAV |
 | v3.7 | DUNE37S`z`.SAV |
 | v3.8 | DUNE38S`z`.SAV |
+| Amiga | DUNE10S`z`.SAV |
 
 > [!NOTE]
 > File names is the only way to know which version of the game is running.
@@ -30,12 +31,6 @@ Dune creates five slots for the game during installation:
 | DUNE`xy`S2.SAV | Manual | user save slot #2 |
 | DUNE`xy`S4.SAV | Automatic | last place visited by player |
 | DUNE`xy`S5.SAV | Automatic | last new sietch explored by player |
-
-## Amiga version
-
-The original Amiga release uses the native save filename `DUNE10S0.SAV`.
-This is separate from the ScummVM engine's Amiga save files, which use the
-`DUNEAMS*.SAV` naming pattern.
 
 # SAV file format
 
