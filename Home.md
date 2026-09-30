@@ -1,6 +1,3 @@
-
-# Welcome to the Dune iOS wiki!
-
 # :space_invader: Sprites
 
 ## Animations
