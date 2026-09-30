@@ -62,15 +62,15 @@
 
 ## DOS floppy audit
 
-The [source-audited DOS floppy phase flowchart (SVG)](Dune-game-phases-floppy.svg) lays out the ordinary route and its important conditions. It is specific to the floppy version; it does not prove that every possible phase and world-state combination is reachable in an uninterrupted playthrough.
+The DOS floppy phase-route graph is under revision and is temporarily omitted. The findings below preserve the textual corrections; route caveats distinguish verified conditions from unverified or data-inferred paths. This page is specific to the floppy release and does not prove that every possible phase and world-state combination is reachable in an uninterrupted playthrough.
 
 The audit found two omitted values: `0x04`, set when troop 5 explains the stillsuits at Tuono-Tuek, and optional `0x2E`, a Thufir hint about Gurney's training role. Phase `0x05` follows recruiting troop 3, the prospectors, at Carthag-Timin while the story is at `0x04`; simply obtaining stillsuits does not set it.
 
 ### Route and state caveats
 
-- Jessica's door condition accepts `0x06` through `0x08`, but the retained ordinary floppy route goes from `0x06` to `0x08`. The diagram leaves an ordinary route to `0x07` unverified.
+- Jessica's door condition accepts `0x06` through `0x08`, but the retained ordinary floppy route goes from `0x06` to `0x08`. An ordinary route to `0x07` remains unverified.
 - Gurney's first qualifying training response can advance the story from `0x64`–`0x67` to `0x68` before Chani is rescued. Her later rescue dialogue can then advance it to `0x6C`. Focused seeded checks cover this ordering; they are not evidence of a normal captured playthrough. The `0x6C` callback is empty, so it adds no room or cutscene.
 - Story phase, final-attack stage, battle flag, troop jobs, and world-map state are separate pieces of game state. The phase byte alone is not a complete quest or reachability model.
 - Ecology victory adds no extra story phase. “Endless play” is an alternate palace-battle resolution, not another phase. The floppy ecology route can capture the Harkonnen palace; the DOS CD vegetation routine skips both palaces, so that route does not carry over to CD.
 
-The flowchart source is included with this wiki page as an editable SVG. Its trigger descriptions distinguish source-audited conditions from unverified or data-inferred routes. Raw game data and capture files are not included.
+A revised node-network diagram will be added after its separate documentation review. Raw game data and capture files are not included.
