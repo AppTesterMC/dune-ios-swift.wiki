@@ -8,4 +8,4 @@ Cryo Interactives's Dune has five known PC releases and an Amiga release:
 | v2.4 | :floppy_disk: | ? | Fixes and improvements unknown. |
 | v3.7 | :cd: | June 22, 1993 | CD-ROM release, featuring footage from the David Lynch movie, voice-acting for all speaking roles, and highly improved, 3D-rendered travelling and location screens. |
 | v3.8 | :cd: | 1995 | Re-released under the "Sold Out" budget brand. Fixes and improvements unknown. |
-| Amiga | Amiga disk | ? | Native save filename: `DUNE10S0.SAV`. |
+| ?(v1.0) | :floppy_disk: | ? | Native save filename: `DUNE10S0.SAV`. |
