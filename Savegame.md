@@ -31,6 +31,12 @@ Dune creates five slots for the game during installation:
 | DUNE`xy`S4.SAV | Automatic | last place visited by player |
 | DUNE`xy`S5.SAV | Automatic | last new sietch explored by player |
 
+## Amiga version
+
+The original Amiga release uses the native save filename `DUNE10S0.SAV`.
+This is separate from the ScummVM engine's Amiga save files, which use the
+`DUNEAMS*.SAV` naming pattern.
+
 # SAV file format
 
 ## File decompression
